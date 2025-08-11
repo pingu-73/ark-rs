@@ -16,7 +16,7 @@ pub mod vtxo;
 
 mod ark_address;
 mod error;
-mod script;
+pub mod script;
 mod tree_tx_output_script;
 mod tx_graph;
 
